@@ -41,7 +41,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           # renovate: datasource=pypi depName=zizmor
-          ZIZMOR_VERSION: 1.32.0
+          ZIZMOR_VERSION: 1.33.1
         run: |
           python3 -m pip install --user "zizmor==${ZIZMOR_VERSION}"
           "$HOME/.local/bin/zizmor" --persona pedantic --format plain .
@@ -102,5 +102,5 @@ jobs:
       - name: Validate the Renovate config
         env:
           # renovate: datasource=npm depName=renovate
-          RENOVATE_VERSION: 44.257.9
+          RENOVATE_VERSION: 45.0.0
         run: npx --yes --package "renovate@${RENOVATE_VERSION}" -- renovate-config-validator --strict .github/renovate.json5
