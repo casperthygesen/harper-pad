@@ -12,7 +12,7 @@ import (
 	"syscall"
 	"unicode/utf8"
 
-	"github.com/cthtrifork/harper-pad/internal/store"
+	"github.com/casperthygesen/harper-pad/internal/store"
 	"github.com/wailsapp/wails/v3/pkg/application"
 )
 

@@ -7,7 +7,7 @@ VET_TAGS  ?= production
 RACE      ?= -race
 # OUT: where `make build` and `make build-server` write the binary.
 OUT       ?= harper-pad
-MODULE    := github.com/cthtrifork/harper-pad
+MODULE    := github.com/casperthygesen/harper-pad
 
 .DEFAULT_GOAL := help
 .PHONY: help test test-frontend check fmt format lint lint-go lint-frontend tools format-frontend vet frontend bindings wails3-install dev dev-frontend build build-server run run-mcp run-mcp-server run-pprof-server screenshots lighthouse htmx

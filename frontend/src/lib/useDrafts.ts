@@ -1,5 +1,5 @@
 import { computed, type Ref, ref, shallowRef, watch } from "vue";
-import type { List } from "../../bindings/github.com/cthtrifork/harper-pad/internal/store";
+import type { List } from "../../bindings/github.com/casperthygesen/harper-pad/internal/store";
 import * as backend from "./backend.ts";
 import { createFileChange } from "./fileChange.ts";
 import { saveLastOpened } from "./lastOpened.ts";

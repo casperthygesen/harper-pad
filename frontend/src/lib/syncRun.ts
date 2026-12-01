@@ -9,7 +9,7 @@ import type { DeviceRecord } from "./syncDevice.ts";
 import { SyncError } from "./syncEnroll.ts";
 import { decide, settle } from "./syncPlan.ts";
 
-type SyncState = import("../../bindings/github.com/cthtrifork/harper-pad/internal/store").SyncState;
+type SyncState = import("../../bindings/github.com/casperthygesen/harper-pad/internal/store").SyncState;
 
 export interface LocalDraft {
   id: string;

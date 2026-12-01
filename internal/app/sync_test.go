@@ -5,7 +5,7 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/cthtrifork/harper-pad/internal/store"
+	"github.com/casperthygesen/harper-pad/internal/store"
 )
 
 // The page reads these as JSON, with the field names the web store uses (frontend/src/lib/webDrafts.ts); renaming one breaks sync on desktop.

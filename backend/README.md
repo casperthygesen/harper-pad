@@ -4,7 +4,7 @@ The optional sync service for Harper Pad: `harper-pad-sync` (the API) and `harpe
 and devices), on PostgreSQL. The design is in [`docs/sync.md`](../docs/sync.md). It offers the health endpoints, the admin
 pages, the schema migrations, device enrollment (`POST /enroll`) and the draft routes (`GET /docs`, `GET` and `PUT /docs/<id>`) and the settings routes (`GET` and `PUT /settings`).
 
-This is its own Go module (`github.com/cthtrifork/harper-pad/backend`) and shares no code with the desktop app. The Kubernetes
+This is its own Go module (`github.com/casperthygesen/harper-pad/backend`) and shares no code with the desktop app. The Kubernetes
 manifests are not kept in this repository.
 
 ## Overview
@@ -186,7 +186,7 @@ and does not replace them.
 
 `.github/workflows/backend-image.yml` builds both Containerfiles on every change under `backend/` (and weekly), scans the image
 with Trivy (a CRITICAL finding with a fix fails; HIGH ones are listed in the job summary) and starts it to check `/healthz`.
-Nothing is published from there. `release.yml` publishes `ghcr.io/cthtrifork/harper-pad-sync` and `harper-pad-admin` for
+Nothing is published from there. `release.yml` publishes `ghcr.io/casperthygesen/harper-pad-sync` and `harper-pad-admin` for
 `linux/amd64` when a version is cut ("Tag and release", see [releasing](../docs/releasing.md)), tagged `1.2.3`, `v1.2.3`
 and, for a final release, `latest`, with SBOM and provenance attestations; the job summary lists each image's digest, which is what the
 cluster pins. The packages

@@ -1,6 +1,6 @@
 // DraftService.SaveDraftToFile for the browser. Chrome and Edge keep a file handle, so later saves overwrite the file; elsewhere the
 // page can only hand over a copy (share sheet or download) and the draft is never linked.
-import type { Draft } from "../../bindings/github.com/cthtrifork/harper-pad/internal/store";
+import type { Draft } from "../../bindings/github.com/casperthygesen/harper-pad/internal/store";
 import { summarize } from "./summarize.ts";
 import type { createWebDrafts } from "./webDrafts.ts";
 

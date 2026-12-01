@@ -4,7 +4,7 @@ import "fake-indexeddb/auto";
 import { createDesktopSyncDrafts, SYNC_STORE_METHODS } from "./desktopSync.ts";
 import { createWebDrafts, openDatabase } from "./webDrafts.ts";
 
-import type { Draft } from "../../bindings/github.com/cthtrifork/harper-pad/internal/store";
+import type { Draft } from "../../bindings/github.com/casperthygesen/harper-pad/internal/store";
 
 type BindingsFn = Parameters<typeof createDesktopSyncDrafts>[0];
 

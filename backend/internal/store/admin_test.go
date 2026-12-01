@@ -9,8 +9,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/cthtrifork/harper-pad/backend/internal/admin"
-	"github.com/cthtrifork/harper-pad/backend/internal/pgtest"
+	"github.com/casperthygesen/harper-pad/backend/internal/admin"
+	"github.com/casperthygesen/harper-pad/backend/internal/pgtest"
 	"github.com/jackc/pgx/v5"
 	"github.com/jackc/pgx/v5/pgxpool"
 )

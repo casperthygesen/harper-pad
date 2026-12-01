@@ -6,7 +6,7 @@ import (
 	"testing"
 	"testing/fstest"
 
-	"github.com/cthtrifork/harper-pad/backend/internal/pgtest"
+	"github.com/casperthygesen/harper-pad/backend/internal/pgtest"
 )
 
 func TestMigrate(t *testing.T) {

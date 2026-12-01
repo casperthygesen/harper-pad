@@ -5,7 +5,7 @@ import (
 	"errors"
 	"unicode/utf8"
 
-	"github.com/cthtrifork/harper-pad/backend/internal/store"
+	"github.com/casperthygesen/harper-pad/backend/internal/store"
 )
 
 // maxBody is a PUT body: the largest text the database takes plus what wraps it. It only keeps a huge body from being read; the size

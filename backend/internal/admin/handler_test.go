@@ -11,9 +11,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/cthtrifork/harper-pad/backend/internal/admin"
-	"github.com/cthtrifork/harper-pad/backend/internal/pgtest"
-	"github.com/cthtrifork/harper-pad/backend/internal/store"
+	"github.com/casperthygesen/harper-pad/backend/internal/admin"
+	"github.com/casperthygesen/harper-pad/backend/internal/pgtest"
+	"github.com/casperthygesen/harper-pad/backend/internal/store"
 )
 
 // twoAccounts reports a second client account, which the admin app must refuse to create invites for.

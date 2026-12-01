@@ -16,7 +16,7 @@ on:
       - .github/workflows/renovate-config.js
       - .github/workflows/renovate.yml
   schedule:
-    - cron: '47 5 * * *' # once a day, as the fallback: the in-cluster Renovate (cthtrifork/talos-gitops) runs every 30 minutes
+    - cron: '47 5 * * *' # once a day, as the fallback: the in-cluster Renovate (casperthygesen/talos-gitops) runs every 30 minutes
   workflow_dispatch:
     inputs:
       log_level:

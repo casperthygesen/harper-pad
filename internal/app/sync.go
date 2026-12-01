@@ -1,7 +1,7 @@
 package app
 
 import (
-	"github.com/cthtrifork/harper-pad/internal/store"
+	"github.com/casperthygesen/harper-pad/internal/store"
 )
 
 // SyncService is the Wails binding for what the sync client needs from the database: which drafts exist and which are changed, the state

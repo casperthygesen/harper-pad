@@ -11,8 +11,8 @@ import (
 	"testing/fstest"
 	"time"
 
-	"github.com/cthtrifork/harper-pad/backend/internal/auth"
-	"github.com/cthtrifork/harper-pad/backend/internal/pgtest"
+	"github.com/casperthygesen/harper-pad/backend/internal/auth"
+	"github.com/casperthygesen/harper-pad/backend/internal/pgtest"
 	"github.com/jackc/pgx/v5/pgconn"
 	"github.com/jackc/pgx/v5/pgxpool"
 )

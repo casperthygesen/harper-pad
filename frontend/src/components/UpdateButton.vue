@@ -2,10 +2,10 @@
 import "../styles/update-button.css"; // loaded with this component, so the web build never carries it
 import { Browser } from "@wailsio/runtime";
 import { computed, onBeforeUnmount, onMounted, ref } from "vue";
-import { UpdateService } from "../../bindings/github.com/cthtrifork/harper-pad/internal/app";
+import { UpdateService } from "../../bindings/github.com/casperthygesen/harper-pad/internal/app";
 import { copyDiagnostics } from "../lib/diagnostics.ts";
 
-const LATEST_RELEASE = "https://github.com/cthtrifork/harper-pad/releases/latest";
+const LATEST_RELEASE = "https://github.com/casperthygesen/harper-pad/releases/latest";
 
 const info = ref({ version: "", enabled: false, reason: "" });
 // idle -> checking -> current | available | error; available -> downloading -> ready | error

@@ -7,9 +7,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/cthtrifork/harper-pad/backend/internal/auth"
-	"github.com/cthtrifork/harper-pad/backend/internal/metrics"
-	"github.com/cthtrifork/harper-pad/backend/internal/store"
+	"github.com/casperthygesen/harper-pad/backend/internal/auth"
+	"github.com/casperthygesen/harper-pad/backend/internal/metrics"
+	"github.com/casperthygesen/harper-pad/backend/internal/store"
 )
 
 // noStore knows no device, so it needs no database.

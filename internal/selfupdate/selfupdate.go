@@ -17,7 +17,7 @@ import (
 
 const (
 	// Repository is where releases are published.
-	Repository = "cthtrifork/harper-pad"
+	Repository = "casperthygesen/harper-pad"
 	// ChecksumAsset is the release asset listing the SHA-256 of every other asset.
 	// The provider looks it up by exact name, so it must not contain the version.
 	ChecksumAsset = "SHA256SUMS"
