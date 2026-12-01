@@ -1,4 +1,4 @@
-module github.com/cthtrifork/harper-pad/backend
+module github.com/casperthygesen/harper-pad/backend
 
 go 1.26.10
 

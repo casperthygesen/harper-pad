@@ -1,5 +1,5 @@
 // Renovate repo config. Renovate runs self-hosted from .github/workflows/renovate.yml (daily fallback, global options in
-// .github/workflows/renovate-config.js) and in the cluster (cthtrifork/talos-gitops), which both read this file as repo
+// .github/workflows/renovate-config.js) and in the cluster (casperthygesen/talos-gitops), which both read this file as repo
 // config, so a pull request that changes it is checked by a dry run (see docs/ci.md).
 {
   $schema: "https://docs.renovatebot.com/renovate-schema.json",

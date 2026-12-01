@@ -6,7 +6,7 @@ adapted to this app. Click the version number at the right end of the top bar (`
 
 ## What happens
 
-1. The first click on the version asks the GitHub API for the latest release of `cthtrifork/harper-pad`. It only
+1. The first click on the version asks the GitHub API for the latest release of `casperthygesen/harper-pad`. It only
    looks; the popover then offers **Download vX.Y.Z** if the release is newer, or says you are up to date.
 2. **Download** fetches the binary and checks it against `SHA256SUMS` from the same release. Nothing is
    installed if it does not match. The popover then offers **Restart to update**.
@@ -49,7 +49,7 @@ entry**. The tarball has three, so it would be rejected, and the default asset m
 lists it first. `internal/selfupdate` therefore skips archives when matching.
 
 Release tags must be semantic versions (`v1.2.3`, `v1.2.3-rc.1`); the leading `v` is handled on both sides.
-The version is stamped into the binary with `-ldflags "-X github.com/cthtrifork/harper-pad/internal/app.version=<tag>"` (the tutorial's `currentVersion`).
+The version is stamped into the binary with `-ldflags "-X github.com/casperthygesen/harper-pad/internal/app.version=<tag>"` (the tutorial's `currentVersion`).
 
 ## Security
 

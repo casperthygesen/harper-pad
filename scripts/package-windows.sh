@@ -11,7 +11,7 @@ version="${1:?usage: package-windows.sh <version> <out-dir>}"
 out="${2:?usage: package-windows.sh <version> <out-dir>}"
 
 app=harper-pad
-module=github.com/cthtrifork/harper-pad
+module=github.com/casperthygesen/harper-pad
 root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$root"
 mkdir -p "$out"

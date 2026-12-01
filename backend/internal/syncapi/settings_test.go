@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/cthtrifork/harper-pad/backend/internal/store"
+	"github.com/casperthygesen/harper-pad/backend/internal/store"
 )
 
 type settingBody struct {

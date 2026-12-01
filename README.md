@@ -1,13 +1,13 @@
 # Harper Pad
 
-[![CI](https://github.com/cthtrifork/harper-pad/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/cthtrifork/harper-pad/actions/workflows/ci.yml)
-[![Security](https://github.com/cthtrifork/harper-pad/actions/workflows/security.yml/badge.svg?branch=main)](https://github.com/cthtrifork/harper-pad/actions/workflows/security.yml)
-[![Pages](https://github.com/cthtrifork/harper-pad/actions/workflows/pages.yml/badge.svg?branch=main)](https://github.com/cthtrifork/harper-pad/actions/workflows/pages.yml)
-[![Release](https://img.shields.io/github/v/release/cthtrifork/harper-pad)](https://github.com/cthtrifork/harper-pad/releases)
+[![CI](https://github.com/casperthygesen/harper-pad/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/casperthygesen/harper-pad/actions/workflows/ci.yml)
+[![Security](https://github.com/casperthygesen/harper-pad/actions/workflows/security.yml/badge.svg?branch=main)](https://github.com/casperthygesen/harper-pad/actions/workflows/security.yml)
+[![Pages](https://github.com/casperthygesen/harper-pad/actions/workflows/pages.yml/badge.svg?branch=main)](https://github.com/casperthygesen/harper-pad/actions/workflows/pages.yml)
+[![Release](https://img.shields.io/github/v/release/casperthygesen/harper-pad)](https://github.com/casperthygesen/harper-pad/releases)
 
 A small desktop writing app for Linux and Windows, also available as a [web app](https://harper.portableinfo.cloud/) on GitHub Pages. Go + [Wails v3](https://v3alpha.wails.io/) with a Vue 3 frontend.
 
-![The editor with grammar and spelling problems listed in the Problems panel](https://raw.githubusercontent.com/cthtrifork/harper-pad/bot/update-screenshots/docs/screenshots/01-editor-with-problems.png)
+![The editor with grammar and spelling problems listed in the Problems panel](https://raw.githubusercontent.com/casperthygesen/harper-pad/bot/update-screenshots/docs/screenshots/01-editor-with-problems.png)
 
 ## What it solves
 

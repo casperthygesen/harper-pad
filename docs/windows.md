@@ -50,7 +50,7 @@ file. Dry runs never sign.
 
 A signed exe from a new publisher can still trigger SmartScreen warnings for a while, until Windows has seen enough
 downloads. Besides the signature you can check `SHA256SUMS` and the GitHub attestation:
-`gh attestation verify harper-pad_windows_amd64.exe --repo cthtrifork/harper-pad` (see
+`gh attestation verify harper-pad_windows_amd64.exe --repo casperthygesen/harper-pad` (see
 [releasing](releasing.md#verifying-a-release)).
 
 ## WebView2

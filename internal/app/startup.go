@@ -3,7 +3,7 @@ package app
 import (
 	"os"
 
-	"github.com/cthtrifork/harper-pad/internal/store"
+	"github.com/casperthygesen/harper-pad/internal/store"
 )
 
 // StartupState is what the page needs before it can show the editor, in one answer. Each call from the page to the Go side is a

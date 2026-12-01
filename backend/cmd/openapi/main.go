@@ -6,8 +6,8 @@ import (
 	"net/http"
 	"os"
 
-	"github.com/cthtrifork/harper-pad/backend/internal/auth"
-	"github.com/cthtrifork/harper-pad/backend/internal/syncapi"
+	"github.com/casperthygesen/harper-pad/backend/internal/auth"
+	"github.com/casperthygesen/harper-pad/backend/internal/syncapi"
 )
 
 const header = "# Generated from the Go types of the routes by `make openapi` in backend/ (cmd/openapi).\n" +

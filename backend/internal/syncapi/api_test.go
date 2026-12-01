@@ -15,10 +15,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/cthtrifork/harper-pad/backend/internal/auth"
-	"github.com/cthtrifork/harper-pad/backend/internal/auth/authtest"
-	"github.com/cthtrifork/harper-pad/backend/internal/pgtest"
-	"github.com/cthtrifork/harper-pad/backend/internal/store"
+	"github.com/casperthygesen/harper-pad/backend/internal/auth"
+	"github.com/casperthygesen/harper-pad/backend/internal/auth/authtest"
+	"github.com/casperthygesen/harper-pad/backend/internal/pgtest"
+	"github.com/casperthygesen/harper-pad/backend/internal/store"
 	"github.com/danielgtaylor/huma/v2"
 )
 

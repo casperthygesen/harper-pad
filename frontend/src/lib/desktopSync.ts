@@ -12,10 +12,10 @@ export const SYNC_STORE_METHODS = [
   "applyRemoteDelete",
 ];
 
-import type { Draft, SyncState } from "../../bindings/github.com/cthtrifork/harper-pad/internal/store";
+import type { Draft, SyncState } from "../../bindings/github.com/casperthygesen/harper-pad/internal/store";
 import { withSummary } from "./summarize.ts";
 
-type Bindings = Pick<typeof import("../../bindings/github.com/cthtrifork/harper-pad/internal/app"), "DraftService" | "SyncService">;
+type Bindings = Pick<typeof import("../../bindings/github.com/casperthygesen/harper-pad/internal/app"), "DraftService" | "SyncService">;
 
 export function createDesktopSyncDrafts(bindings: () => Promise<Bindings>) {
   const drafts = async () => (await bindings()).DraftService;

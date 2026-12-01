@@ -75,8 +75,8 @@ is a good place). Rotating the key means updating the secrets; users import the 
 ## Packages
 
 `scripts/package-linux.sh` runs `wails3 tool package` (nfpm) with `build/linux/nfpm/nfpm.yaml`. They install the
-binary to `/usr/bin/harper-pad`, the launcher `build/linux/io.github.cthtrifork.harper-pad.desktop` (category Office, startup
-notification, `StartupWMClass=io.github.cthtrifork.harper-pad`, matching `ApplicationID` in `main.go`) and the icon in hicolor (256px PNG
+binary to `/usr/bin/harper-pad`, the launcher `build/linux/io.github.casperthygesen.harper-pad.desktop` (category Office, startup
+notification, `StartupWMClass=io.github.casperthygesen.harper-pad`, matching `ApplicationID` in `main.go`) and the icon in hicolor (256px PNG
 and scalable SVG). Dependencies are `libgtk-4-1` and `libwebkitgtk-6.0-4` (`gtk4`, `webkitgtk6.0` for the rpm).
 The packages are built from the Ubuntu 24.04 binary, so the Fedora package needs a Fedora with
 WebKitGTK 6 and a glibc that new. Try it locally with a built binary: `make wails3-install` then
@@ -133,16 +133,16 @@ The release job signs a SLSA build-provenance attestation for the binaries, tarb
 the binary, then verifies them itself before creating the release. To check a download by hand:
 
 ```sh
-gh attestation verify harper-pad_linux_amd64 --repo cthtrifork/harper-pad
-gh attestation verify harper-pad_linux_amd64 --repo cthtrifork/harper-pad \
+gh attestation verify harper-pad_linux_amd64 --repo casperthygesen/harper-pad
+gh attestation verify harper-pad_linux_amd64 --repo casperthygesen/harper-pad \
   --predicate-type https://cyclonedx.org/bom
 ```
 
 With immutable releases on, GitHub's own attestation covers the tag, commit and assets, and the CLI checks it:
 
 ```sh
-gh release verify v1.2.3 --repo cthtrifork/harper-pad
-gh release verify-asset v1.2.3 harper-pad_linux_amd64 --repo cthtrifork/harper-pad
+gh release verify v1.2.3 --repo casperthygesen/harper-pad
+gh release verify-asset v1.2.3 harper-pad_linux_amd64 --repo casperthygesen/harper-pad
 ```
 
 The packages are also signed with the release PGP key. Import `harper-pad-release-key.asc` from the release, check

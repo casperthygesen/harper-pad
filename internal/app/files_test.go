@@ -9,7 +9,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/cthtrifork/harper-pad/internal/store"
+	"github.com/casperthygesen/harper-pad/internal/store"
 )
 
 func TestSaveDraftToFile(t *testing.T) {

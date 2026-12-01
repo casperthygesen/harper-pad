@@ -6,7 +6,7 @@ import (
 	"os"
 	"strings"
 
-	"github.com/cthtrifork/harper-pad/internal/selfupdate"
+	"github.com/casperthygesen/harper-pad/internal/selfupdate"
 	"github.com/wailsapp/wails/v3/pkg/application"
 	"github.com/wailsapp/wails/v3/pkg/updater"
 )
@@ -105,7 +105,7 @@ func (s *UpdateService) RestartToUpdate() error {
 	return s.app.Updater.Restart(context.Background())
 }
 
-// version is stamped at release time: -ldflags "-X github.com/cthtrifork/harper-pad/internal/app.version=v1.2.3".
+// version is stamped at release time: -ldflags "-X github.com/casperthygesen/harper-pad/internal/app.version=v1.2.3".
 var version = "dev"
 
 // Version is the stamped release version, or "dev" for an unstamped build.

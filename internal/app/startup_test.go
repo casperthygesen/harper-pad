@@ -4,7 +4,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/cthtrifork/harper-pad/internal/store"
+	"github.com/casperthygesen/harper-pad/internal/store"
 )
 
 func TestStartupFirstRun(t *testing.T) {

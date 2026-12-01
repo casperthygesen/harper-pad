@@ -8,8 +8,8 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/cthtrifork/harper-pad/backend/internal/metrics"
-	"github.com/cthtrifork/harper-pad/backend/internal/store"
+	"github.com/casperthygesen/harper-pad/backend/internal/metrics"
+	"github.com/casperthygesen/harper-pad/backend/internal/store"
 	"github.com/danielgtaylor/huma/v2"
 )
 

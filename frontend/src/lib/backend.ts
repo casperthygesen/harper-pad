@@ -10,10 +10,10 @@ import { createDeviceStore } from "./syncDevice.ts";
 import { withSummary } from "./summarize.ts";
 import { fileName, saveWebFile, sharesFiles } from "./webFiles.ts";
 
-type Bindings = typeof import("../../bindings/github.com/cthtrifork/harper-pad/internal/app");
-type Settings = import("../../bindings/github.com/cthtrifork/harper-pad/internal/app").Settings;
-type Draft = import("../../bindings/github.com/cthtrifork/harper-pad/internal/store").Draft;
-type FileCheck = import("../../bindings/github.com/cthtrifork/harper-pad/internal/app").FileCheck;
+type Bindings = typeof import("../../bindings/github.com/casperthygesen/harper-pad/internal/app");
+type Settings = import("../../bindings/github.com/casperthygesen/harper-pad/internal/app").Settings;
+type Draft = import("../../bindings/github.com/casperthygesen/harper-pad/internal/store").Draft;
+type FileCheck = import("../../bindings/github.com/casperthygesen/harper-pad/internal/app").FileCheck;
 
 export const isWeb = import.meta.env?.MODE === "web";
 
@@ -23,7 +23,7 @@ export const sharing = isWeb && sharesFiles();
 // Only called when !isWeb. The guard is a build-time constant, so the web bundle drops the import and with it the Wails code.
 const bindings = (isWeb
   ? undefined
-  : () => import("../../bindings/github.com/cthtrifork/harper-pad/internal/app")) as unknown as () => Promise<Bindings>;
+  : () => import("../../bindings/github.com/casperthygesen/harper-pad/internal/app")) as unknown as () => Promise<Bindings>;
 
 const emptySettings = () => ({ version: 1, words: [], ignored: "" });
 

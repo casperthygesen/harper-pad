@@ -1,4 +1,4 @@
-module github.com/cthtrifork/harper-pad
+module github.com/casperthygesen/harper-pad
 
 go 1.26.0
 

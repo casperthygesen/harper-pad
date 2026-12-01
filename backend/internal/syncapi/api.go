@@ -11,9 +11,9 @@ import (
 	"sync"
 	"unicode/utf8"
 
-	"github.com/cthtrifork/harper-pad/backend/internal/auth"
-	"github.com/cthtrifork/harper-pad/backend/internal/metrics"
-	"github.com/cthtrifork/harper-pad/backend/internal/store"
+	"github.com/casperthygesen/harper-pad/backend/internal/auth"
+	"github.com/casperthygesen/harper-pad/backend/internal/metrics"
+	"github.com/casperthygesen/harper-pad/backend/internal/store"
 	"github.com/danielgtaylor/huma/v2"
 	"github.com/danielgtaylor/huma/v2/adapters/humago"
 )
@@ -77,14 +77,14 @@ func (a *API) config() huma.Config {
 		"than /enroll also need `Authorization: DPoP <device token>`. The proof is a JWT signed with the device's key (RFC 9449 " +
 		"section 4.2): `typ` `dpop+jwt`, `alg` `ES256`, the public key in the `jwk` header, and the claims `jti`, `htm`, `htu`, " +
 		"`iat` and, with a token, `ath`. Credential failures are all the same 401 and say nothing about the cause."
-	cfg.Info.Contact = &huma.Contact{Name: "Harper Pad", URL: "https://github.com/cthtrifork/harper-pad"}
+	cfg.Info.Contact = &huma.Contact{Name: "Harper Pad", URL: "https://github.com/casperthygesen/harper-pad"}
 	cfg.Info.License = &huma.License{Name: "Apache-2.0", Identifier: "Apache-2.0"}
 	cfg.Tags = []*huma.Tag{
 		{Name: "enrollment", Description: "Spend an invite from the admin UI and get a device token."},
 		{Name: "drafts", Description: "List, read and write the drafts of an enrolled device."},
 		{Name: "settings", Description: "The personal dictionary and the ignore list, one document; the last device to write wins."},
 	}
-	cfg.ExternalDocs = &huma.ExternalDocs{Description: "How the sync works (docs/sync.md)", URL: "https://github.com/cthtrifork/harper-pad/blob/main/docs/sync.md"}
+	cfg.ExternalDocs = &huma.ExternalDocs{Description: "How the sync works (docs/sync.md)", URL: "https://github.com/casperthygesen/harper-pad/blob/main/docs/sync.md"}
 	// Scalar's options (https://github.com/scalar/scalar/blob/main/documentation/configuration.md). Every route needs a DPoP proof
 	// signed with a device key, which the page's "Test Request" cannot make, so it is hidden along with the client picker and
 	// the dev tools; the schema list is noise for a phone.
