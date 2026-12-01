@@ -23,14 +23,14 @@ import * as $models from "./models.js";
  * DeleteDraft removes a draft. Deleting one that is not there is not an error.
  */
 export function DeleteDraft(id: string): $CancellablePromise<void> {
-    return $Call.ByID(2829880215, id);
+    return $Call.ByID(3794735500, id);
 }
 
 /**
  * GetDraft returns one draft with its full content.
  */
 export function GetDraft(id: string): $CancellablePromise<store$0.Draft> {
-    return $Call.ByID(3990251512, id).then(($result: any) => {
+    return $Call.ByID(4183990197, id).then(($result: any) => {
         return $$createType0($result);
     });
 }
@@ -41,7 +41,7 @@ export function GetDraft(id: string): $CancellablePromise<store$0.Draft> {
  * the draft first (flush) so that "the draft as stored" is what is on screen.
  */
 export function LinkedFileStatus(id: string): $CancellablePromise<$models.FileCheck> {
-    return $Call.ByID(2003805254, id).then(($result: any) => {
+    return $Call.ByID(3368730663, id).then(($result: any) => {
         return $$createType1($result);
     });
 }
@@ -52,7 +52,7 @@ export function LinkedFileStatus(id: string): $CancellablePromise<$models.FileCh
  * An error says why when the file is not there, not text or too large.
  */
 export function LinkedFileText(id: string): $CancellablePromise<$models.FileText> {
-    return $Call.ByID(2854430203, id).then(($result: any) => {
+    return $Call.ByID(2337890758, id).then(($result: any) => {
         return $$createType2($result);
     });
 }
@@ -61,7 +61,7 @@ export function LinkedFileText(id: string): $CancellablePromise<$models.FileText
  * ListDrafts returns a page of drafts, newest first, with a title, an excerpt and a task preview for each.
  */
 export function ListDrafts(limit: number, offset: number): $CancellablePromise<store$0.List> {
-    return $Call.ByID(1319362539, limit, offset).then(($result: any) => {
+    return $Call.ByID(820275794, limit, offset).then(($result: any) => {
         return $$createType3($result);
     });
 }
@@ -72,7 +72,7 @@ export function ListDrafts(limit: number, offset: number): $CancellablePromise<s
  * returned; if the file changed again since, nothing is recorded and the error says so.
  */
 export function RecordLinkedFile(id: string, stamp: string): $CancellablePromise<void> {
-    return $Call.ByID(1974444409, id, stamp);
+    return $Call.ByID(2796017124, id, stamp);
 }
 
 /**
@@ -80,7 +80,7 @@ export function RecordLinkedFile(id: string, stamp: string): $CancellablePromise
  * stored brings it back, which is how deleting is undone.
  */
 export function SaveDraft(d: store$0.Draft): $CancellablePromise<store$0.Draft> {
-    return $Call.ByID(3725302225, d).then(($result: any) => {
+    return $Call.ByID(225219618, d).then(($result: any) => {
         return $$createType0($result);
     });
 }
@@ -93,7 +93,7 @@ export function SaveDraft(d: store$0.Draft): $CancellablePromise<store$0.Draft> 
  * When something else changed the file since this app wrote it, nothing is written and Conflict is true, unless overwrite is set.
  */
 export function SaveDraftToFile(d: store$0.Draft, saveAs: boolean, overwrite: boolean, suggestedName: string): $CancellablePromise<$models.FileSave> {
-    return $Call.ByID(89900998, d, saveAs, overwrite, suggestedName).then(($result: any) => {
+    return $Call.ByID(2122197865, d, saveAs, overwrite, suggestedName).then(($result: any) => {
         return $$createType4($result);
     });
 }
@@ -102,7 +102,7 @@ export function SaveDraftToFile(d: store$0.Draft, saveAs: boolean, overwrite: bo
  * SearchDrafts returns the drafts whose text contains query, newest first.
  */
 export function SearchDrafts(query: string, limit: number): $CancellablePromise<store$0.List> {
-    return $Call.ByID(2798507011, query, limit).then(($result: any) => {
+    return $Call.ByID(1229522182, query, limit).then(($result: any) => {
         return $$createType3($result);
     });
 }
@@ -112,7 +112,7 @@ export function SearchDrafts(query: string, limit: number): $CancellablePromise<
  * drafts cannot be read; the old file is kept, never deleted. It returns where the old file went.
  */
 export function StartFresh(): $CancellablePromise<string> {
-    return $Call.ByID(3053477399);
+    return $Call.ByID(1190241078);
 }
 
 /**
@@ -121,7 +121,7 @@ export function StartFresh(): $CancellablePromise<string> {
  * there is nothing to restore or the draft got a link since.
  */
 export function UndoUnlinkDraftFile(id: string): $CancellablePromise<store$0.Draft> {
-    return $Call.ByID(1422134571, id).then(($result: any) => {
+    return $Call.ByID(709445020, id).then(($result: any) => {
         return $$createType0($result);
     });
 }
@@ -131,7 +131,7 @@ export function UndoUnlinkDraftFile(id: string): $CancellablePromise<store$0.Dra
  * in memory, so UndoUnlinkDraftFile can restore it; the page never names a path.
  */
 export function UnlinkDraftFile(id: string): $CancellablePromise<store$0.Draft> {
-    return $Call.ByID(3035261061, id).then(($result: any) => {
+    return $Call.ByID(3300463138, id).then(($result: any) => {
         return $$createType0($result);
     });
 }

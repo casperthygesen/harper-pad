@@ -21,7 +21,7 @@ import * as store$0 from "../store/models.js";
  * AllDraftIDs returns the id of every draft.
  */
 export function AllDraftIDs(): $CancellablePromise<string[]> {
-    return $Call.ByID(308993143).then(($result: any) => {
+    return $Call.ByID(903338986).then(($result: any) => {
         return $$createType0($result);
     });
 }
@@ -30,7 +30,7 @@ export function AllDraftIDs(): $CancellablePromise<string[]> {
  * ApplyRemote stores a draft as the server has it, with the server's times, and records it as synced. The same checks as SaveDraft apply.
  */
 export function ApplyRemote(d: store$0.Draft, version: number): $CancellablePromise<store$0.Draft> {
-    return $Call.ByID(1014886829, d, version).then(($result: any) => {
+    return $Call.ByID(2963382704, d, version).then(($result: any) => {
         return $$createType1($result);
     });
 }
@@ -39,21 +39,21 @@ export function ApplyRemote(d: store$0.Draft, version: number): $CancellableProm
  * ApplyRemoteDelete removes a draft because the server's copy is a tombstone, and records that, so it is not a pending delete.
  */
 export function ApplyRemoteDelete(id: string, version: number, updatedAt: number): $CancellablePromise<void> {
-    return $Call.ByID(103099010, id, version, updatedAt);
+    return $Call.ByID(2252500747, id, version, updatedAt);
 }
 
 /**
  * DraftChanged reports whether one draft differs from what the server last held (false when there is no such draft).
  */
 export function DraftChanged(id: string): $CancellablePromise<boolean> {
-    return $Call.ByID(4275725556, id);
+    return $Call.ByID(2990827311, id);
 }
 
 /**
  * DraftChanges lists the drafts to upload and the drafts deleted here that the server still has. It reads every draft, so it is for Sync all.
  */
 export function DraftChanges(): $CancellablePromise<store$0.Changes> {
-    return $Call.ByID(3990506033).then(($result: any) => {
+    return $Call.ByID(2672052550).then(($result: any) => {
         return $$createType2($result);
     });
 }
@@ -62,7 +62,7 @@ export function DraftChanges(): $CancellablePromise<store$0.Changes> {
  * DraftSyncState returns what the server held for a draft at the last sync, or nil when it was never told about it.
  */
 export function DraftSyncState(id: string): $CancellablePromise<store$0.SyncState | null> {
-    return $Call.ByID(3387649532, id).then(($result: any) => {
+    return $Call.ByID(732019091, id).then(($result: any) => {
         return $$createType4($result);
     });
 }
@@ -71,7 +71,7 @@ export function DraftSyncState(id: string): $CancellablePromise<store$0.SyncStat
  * MarkSynced records what the server now holds for a draft, after a push it accepted.
  */
 export function MarkSynced(id: string, state: store$0.SyncState): $CancellablePromise<void> {
-    return $Call.ByID(4215723358, id, state);
+    return $Call.ByID(1546857613, id, state);
 }
 
 // Private type creation functions

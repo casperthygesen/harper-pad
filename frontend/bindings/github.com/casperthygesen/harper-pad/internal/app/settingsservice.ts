@@ -20,7 +20,7 @@ import * as $models from "./models.js";
  * cannot be opened (for example a newer one) is an error the UI shows.
  */
 export function LoadSettings(): $CancellablePromise<$models.Settings> {
-    return $Call.ByID(1949220790).then(($result: any) => {
+    return $Call.ByID(512142397).then(($result: any) => {
         return $$createType0($result);
     });
 }
@@ -29,7 +29,7 @@ export function LoadSettings(): $CancellablePromise<$models.Settings> {
  * SaveSettings validates and saves the settings. The frontend sends the whole set after every change.
  */
 export function SaveSettings($in: $models.Settings): $CancellablePromise<void> {
-    return $Call.ByID(2353209875, $in);
+    return $Call.ByID(4033125620, $in);
 }
 
 // Private type creation functions

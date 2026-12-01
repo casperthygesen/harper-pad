@@ -18,14 +18,14 @@ import * as $models from "./models.js";
  * DemoMode returns the banner text when a development build runs in demo mode (HARPER_PAD_DEMO is set), and an empty string otherwise.
  */
 export function DemoMode(): $CancellablePromise<string> {
-    return $Call.ByID(2371659401);
+    return $Call.ByID(1626298296);
 }
 
 /**
  * Startup returns what the page needs to start: the demo banner, the most recent draft and the number of drafts.
  */
 export function Startup(): $CancellablePromise<$models.StartupState> {
-    return $Call.ByID(3746126598).then(($result: any) => {
+    return $Call.ByID(3368636105).then(($result: any) => {
         return $$createType0($result);
     });
 }
@@ -34,7 +34,7 @@ export function Startup(): $CancellablePromise<$models.StartupState> {
  * Version reports the build version, so the frontend can show it.
  */
 export function Version(): $CancellablePromise<string> {
-    return $Call.ByID(336791947);
+    return $Call.ByID(1903898436);
 }
 
 // Private type creation functions
