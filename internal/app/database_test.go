@@ -3,7 +3,7 @@ package app
 import (
 	"testing"
 
-	"github.com/cthtrifork/harper-pad/internal/store"
+	"github.com/casperthygesen/harper-pad/internal/store"
 )
 
 // The drafts and the settings are two services on one database: one file, one connection, closed by DraftService on quit.

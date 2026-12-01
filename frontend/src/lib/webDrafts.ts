@@ -1,7 +1,7 @@
 // DraftService's operations over IndexedDB, for the web build. A draft's text and its summary are two records in one transaction, so
 // listing never reads the text. IDs, limits and messages match internal/store.
 import { type IDBPDatabase, openDB } from "idb";
-import type { Draft, List, Summary, SyncState } from "../../bindings/github.com/cthtrifork/harper-pad/internal/store";
+import type { Draft, List, Summary, SyncState } from "../../bindings/github.com/casperthygesen/harper-pad/internal/store";
 import { withDb as sharedWithDb } from "./kv.ts";
 import { contentHash } from "./contentHash.ts";
 import { isProtected } from "./protectedDrafts.ts";

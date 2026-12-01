@@ -4,7 +4,7 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/cthtrifork/harper-pad/internal/store"
+	"github.com/casperthygesen/harper-pad/internal/store"
 )
 
 func TestDraftsThroughTheService(t *testing.T) {

@@ -11,8 +11,8 @@ maintainer: Harper Pad maintainers <noreply@users.noreply.github.com>
 description: |-
   Grammar-checked writing editor with a scratch pad drawer.
   Harper runs on-device as WebAssembly; nothing leaves the machine.
-vendor: cthtrifork
-homepage: https://github.com/cthtrifork/harper-pad
+vendor: casperthygesen
+homepage: https://github.com/casperthygesen/harper-pad
 license: Apache-2.0
 
 contents:
@@ -20,8 +20,8 @@ contents:
     dst: /usr/bin/harper-pad
     file_info:
       mode: 0755
-  - src: ./build/linux/io.github.cthtrifork.harper-pad.desktop
-    dst: /usr/share/applications/io.github.cthtrifork.harper-pad.desktop
+  - src: ./build/linux/io.github.casperthygesen.harper-pad.desktop
+    dst: /usr/share/applications/io.github.casperthygesen.harper-pad.desktop
   - src: ./build/appicon.png
     dst: /usr/share/icons/hicolor/256x256/apps/harper-pad.png
   - src: ./frontend/public/favicon.svg

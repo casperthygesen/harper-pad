@@ -10,11 +10,11 @@ import (
 	"net/http"
 	"os"
 
-	"github.com/cthtrifork/harper-pad/backend/internal/admin"
-	"github.com/cthtrifork/harper-pad/backend/internal/config"
-	"github.com/cthtrifork/harper-pad/backend/internal/metrics"
-	"github.com/cthtrifork/harper-pad/backend/internal/server"
-	"github.com/cthtrifork/harper-pad/backend/internal/store"
+	"github.com/casperthygesen/harper-pad/backend/internal/admin"
+	"github.com/casperthygesen/harper-pad/backend/internal/config"
+	"github.com/casperthygesen/harper-pad/backend/internal/metrics"
+	"github.com/casperthygesen/harper-pad/backend/internal/server"
+	"github.com/casperthygesen/harper-pad/backend/internal/store"
 )
 
 func main() {

@@ -8,7 +8,7 @@ Unicode true
 ## the installed exe, which it can only do in a folder the user can write to (Program Files would not be).
 ####
 !define INFO_PROJECTNAME    "harper-pad"
-!define INFO_COMPANYNAME    "cthtrifork"
+!define INFO_COMPANYNAME    "casperthygesen"
 !define INFO_PRODUCTNAME    "Harper Pad"
 !define INFO_COPYRIGHT      "Apache-2.0 licensed"
 !define PRODUCT_EXECUTABLE  "harper-pad.exe"

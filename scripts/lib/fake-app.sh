@@ -4,7 +4,7 @@
 
 fake_app_build() {
   make frontend
-  CGO_ENABLED=0 go build -tags server -ldflags "-X github.com/cthtrifork/harper-pad/internal/app.version=v1.2.3" -o "$1/app" .
+  CGO_ENABLED=0 go build -tags server -ldflags "-X github.com/casperthygesen/harper-pad/internal/app.version=v1.2.3" -o "$1/app" .
 }
 
 fake_app_start() {

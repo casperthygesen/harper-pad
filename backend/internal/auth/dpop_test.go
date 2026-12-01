@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/cthtrifork/harper-pad/backend/internal/auth/authtest"
+	"github.com/casperthygesen/harper-pad/backend/internal/auth/authtest"
 )
 
 const htu = "https://sync.example.org/enroll"

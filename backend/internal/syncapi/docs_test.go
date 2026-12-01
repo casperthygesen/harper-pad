@@ -8,8 +8,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/cthtrifork/harper-pad/backend/internal/auth/authtest"
-	"github.com/cthtrifork/harper-pad/backend/internal/store"
+	"github.com/casperthygesen/harper-pad/backend/internal/auth/authtest"
+	"github.com/casperthygesen/harper-pad/backend/internal/store"
 )
 
 const (

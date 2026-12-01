@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed, onBeforeUnmount, onMounted, type PropType, ref, watch } from "vue";
-import type { Summary } from "../../bindings/github.com/cthtrifork/harper-pad/internal/store";
+import type { Summary } from "../../bindings/github.com/casperthygesen/harper-pad/internal/store";
 import { copyDiagnostics } from "../lib/diagnostics.ts";
 import { whenLabel } from "../lib/when.ts";
 import { COPY_LABELS } from "../lib/conflict.ts";

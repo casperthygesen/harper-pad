@@ -12,12 +12,12 @@ import (
 
 	"github.com/jackc/pgx/v5/pgxpool"
 
-	"github.com/cthtrifork/harper-pad/backend/internal/auth"
-	"github.com/cthtrifork/harper-pad/backend/internal/config"
-	"github.com/cthtrifork/harper-pad/backend/internal/metrics"
-	"github.com/cthtrifork/harper-pad/backend/internal/server"
-	"github.com/cthtrifork/harper-pad/backend/internal/store"
-	"github.com/cthtrifork/harper-pad/backend/internal/syncapi"
+	"github.com/casperthygesen/harper-pad/backend/internal/auth"
+	"github.com/casperthygesen/harper-pad/backend/internal/config"
+	"github.com/casperthygesen/harper-pad/backend/internal/metrics"
+	"github.com/casperthygesen/harper-pad/backend/internal/server"
+	"github.com/casperthygesen/harper-pad/backend/internal/store"
+	"github.com/casperthygesen/harper-pad/backend/internal/syncapi"
 )
 
 // version is the release, set at build time with -ldflags "-X main.version=..." (Containerfile.sync, from APP_VERSION).

@@ -3,7 +3,7 @@ package app
 import (
 	"sync"
 
-	"github.com/cthtrifork/harper-pad/internal/store"
+	"github.com/casperthygesen/harper-pad/internal/store"
 )
 
 // DraftService is the Wails binding for the scratch pad: the drafts in the database, saving one to a file, and recovering from a

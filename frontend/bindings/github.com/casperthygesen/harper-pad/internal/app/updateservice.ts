@@ -19,7 +19,7 @@ import * as $models from "./models.js";
  * nothing is downloaded until InstallUpdate is called.
  */
 export function CheckForUpdates(): $CancellablePromise<$models.UpdateStatus> {
-    return $Call.ByID(3407470306).then(($result: any) => {
+    return $Call.ByID(787123983).then(($result: any) => {
         return $$createType0($result);
     });
 }
@@ -30,21 +30,21 @@ export function CheckForUpdates(): $CancellablePromise<$models.UpdateStatus> {
  * called from a binding (its own goroutine), never the UI thread.
  */
 export function InstallUpdate(): $CancellablePromise<void> {
-    return $Call.ByID(4258446591);
+    return $Call.ByID(3109608274);
 }
 
 /**
  * RestartToUpdate swaps the staged binary in and relaunches the app.
  */
 export function RestartToUpdate(): $CancellablePromise<void> {
-    return $Call.ByID(3396248634);
+    return $Call.ByID(2133557119);
 }
 
 /**
  * UpdateInfo reports the running version and whether it can update itself.
  */
 export function UpdateInfo(): $CancellablePromise<$models.UpdateInfo> {
-    return $Call.ByID(4153657598).then(($result: any) => {
+    return $Call.ByID(298556873).then(($result: any) => {
         return $$createType1($result);
     });
 }
