@@ -29,6 +29,12 @@ on:
       RELEASE_GPG_PASSPHRASE:
         description: Passphrase of that key; leave unset for a key without one
         required: false
+      COSIGN_PRIVATE_KEY:
+        description: cosign private key that signs the backend images; leave unset to sign only keyless
+        required: false
+      COSIGN_PASSWORD:
+        description: Password of the cosign private key
+        required: false
 
 permissions:
   contents: read
@@ -432,6 +438,8 @@ jobs:
         name: [sync, admin]
     env:
       IMAGE: ghcr.io/${{ github.repository_owner }}/harper-pad-${{ matrix.name }}
+      COSIGN_PRIVATE_KEY: ${{ secrets.COSIGN_PRIVATE_KEY }}
+      COSIGN_PASSWORD: ${{ secrets.COSIGN_PASSWORD }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -483,6 +491,17 @@ jobs:
           subject-name: ${{ env.IMAGE }}
           subject-digest: ${{ steps.push.outputs.digest }}
           push-to-registry: true
+
+      # The cluster verifies this signature against the public key, which needs no Fulcio or rekor call.
+      - name: Install cosign
+        if: env.COSIGN_PRIVATE_KEY != ''
+        uses: sigstore/cosign-installer@756fe2d284c7292c4e9b62c8a28f1e5629c59532 # v4.1.3
+
+      - name: Sign the image with the cosign key
+        if: env.COSIGN_PRIVATE_KEY != ''
+        env:
+          DIGEST: ${{ steps.push.outputs.digest }}
+        run: cosign sign --yes --key env://COSIGN_PRIVATE_KEY "${IMAGE}@${DIGEST}"
 
       # The cluster pins by digest.
       - name: Digest
