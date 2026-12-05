@@ -48,7 +48,7 @@ env:
   GOTOOLCHAIN: local
   APP: harper-pad
   # renovate: datasource=github-releases depName=aquasecurity/trivy
-  TRIVY_VERSION: v0.76.2
+  TRIVY_VERSION: v0.77.0
 
 jobs:
   # The version and the "is this a real release" decision, on their own so the checks and the binary
