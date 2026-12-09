@@ -503,6 +503,18 @@ jobs:
           DIGEST: ${{ steps.push.outputs.digest }}
         run: cosign sign --yes --key env://COSIGN_PRIVATE_KEY "${IMAGE}@${DIGEST}"
 
+      # The public half of the signing key, for whoever verifies the backend images (cosign verify --key). It is not a secret.
+      - name: Print the cosign public key
+        if: env.COSIGN_PRIVATE_KEY != ''
+        run: |
+          cosign public-key --key env://COSIGN_PRIVATE_KEY | tee cosign.pub
+          {
+            echo "### cosign public key"
+            echo '```'
+            cat cosign.pub
+            echo '```'
+          } >> "${GITHUB_STEP_SUMMARY}"
+
       # The cluster pins by digest.
       - name: Digest
         env:
