@@ -55,7 +55,7 @@ flowchart LR
 | [`harper-pad-admin`](cmd/harper-pad-admin/README.md) | Deployment with a `cloudflared` sidecar | The admin hostname through Cloudflare Access | Enrollment URLs, devices, schema migrations |
 | PostgreSQL | CloudNativePG `Cluster` | Sync and admin pods only | All server state; TLS and client certificates, no passwords |
 
-Two database roles: `harper_admin` owns the tables and applies the migrations; `harper_sync` has rows only. The devices stay the
+Three database roles: `harper_admin` owns the tables and applies the migrations; `harper_sync` has rows only; `harper_ui` is the admin UI's role when it runs with `MIGRATIONS=wait`: the grants of `0003_admin_ui_role.sql` (devices, invites, the client account) and nothing on notes or DDL. The devices stay the
 source of truth, so a lost server is rebuilt by re-enrolling them and running Sync all. The Kubernetes manifests live in the
 cluster's GitOps repository; run one sync replica.
 
@@ -104,6 +104,8 @@ row-level rights, and `harper_sync` has no DDL. The schema is `0001_init.sql` pl
 `/readyz` is 503 and the start is retried every 2 to 30 s; `/healthz` stays 200. `harper-pad-sync` applies nothing: its `/readyz` is 503
 until every embedded migration is recorded in `schema_migrations`, so it never serves a database without its tables or grants. The two
 are versioned together; a new sync image waits for the matching admin.
+
+**Splitting the owner from the UI.** `harper-pad-admin migrate` applies the migrations as the owner and exits (run it as a Job); `harper-pad-admin serve` with `MIGRATIONS=wait` applies nothing and waits like the sync service, so the pod that faces the internet can log in as `harper_ui` and never holds the owner's credential. Without `MIGRATIONS` (or `apply`) `serve` migrates at start as before. `0003` fails until the cluster has created the role `harper_ui`.
 
 PostgreSQL does not have to be up at start: the pool connects lazily, `/readyz` reports 503 until it is, and the pod recovers by
 itself. On SIGTERM `/readyz` turns 503, the process waits 5 s for Traefik and the endpoints to notice, drains in-flight requests

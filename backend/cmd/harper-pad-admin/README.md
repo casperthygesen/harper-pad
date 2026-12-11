@@ -8,7 +8,8 @@ A small Go + HTMX server for the operator: it creates enrollment URLs and manage
 One page, no navigation, usable at phone width: a name field with **Add device** (the enrollment URL is shown once, with Copy and a
 countdown), the pending URLs with Cancel, and the devices with Rename and Revoke. It has no feature that reads or writes notes.
 At start it applies the migrations in `internal/store/migrations/` as `harper_admin`, the owner of the database and tables, and
-grants `harper_sync` its row-level rights.
+grants `harper_sync` its row-level rights. `harper-pad-admin migrate` does only that and exits; with `MIGRATIONS=wait` the UI applies
+nothing and can log in as `harper_ui`, which holds only the grants of migration `0003` (no DDL, no notes).
 
 ## Access
 

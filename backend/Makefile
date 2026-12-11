@@ -37,7 +37,7 @@ E2E_CERTS := $(CURDIR)/.e2e-certs
 E2E_PG_PORT ?= 15432
 export E2E_PG_PORT
 
-E2E_CERT_FILES := ca.crt client.crt client.key admin.crt admin.key wrongcn.crt wrongcn.key
+E2E_CERT_FILES := ca.crt client.crt client.key admin.crt admin.key ui.crt ui.key wrongcn.crt wrongcn.key
 
 e2e-certs: ## Copy the running stack's throwaway certificates into .e2e-certs/ (the stack must be up)
 	rm -rf $(E2E_CERTS) && mkdir -p $(E2E_CERTS)

@@ -15,8 +15,8 @@ import (
 	"github.com/jackc/pgx/v5/pgxpool"
 )
 
-// Admin is the PostgreSQL implementation of admin.Store. It runs as the harper_admin role, so the database itself refuses
-// anything beyond the grants in migrations/0001_init.sql: it can list, rename and delete devices, create, list and delete
+// Admin is the PostgreSQL implementation of admin.Store. It runs as harper_ui (or as the owner harper_admin), so the database itself
+// refuses anything beyond the grants in migrations/0003_admin_ui_role.sql: it can list, rename and delete devices, create, list and delete
 // invites, and read the client accounts. It cannot read a note.
 type Admin struct {
 	db  *pgxpool.Pool
