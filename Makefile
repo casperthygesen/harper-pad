@@ -30,7 +30,7 @@ format: fmt format-frontend ## Format the Go code and the Vue app
 
 # Dev tool versions. Renovate keeps them current through the `# renovate:` comments (renovate.json5).
 # renovate: datasource=github-releases depName=golangci/golangci-lint
-GOLANGCI_LINT_VERSION := v2.15.0
+GOLANGCI_LINT_VERSION := v2.16.0
 # renovate: datasource=go depName=golang.org/x/tools
 GOIMPORTS_VERSION := v0.53.0
 
