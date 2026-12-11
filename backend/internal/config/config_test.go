@@ -78,3 +78,16 @@ func TestLoadSyncOrigins(t *testing.T) {
 		}
 	}
 }
+
+func TestLoadAdminMigrations(t *testing.T) {
+	t.Setenv("SYNC_PUBLIC_URL", "https://sync.example.org")
+	for value, want := range map[string]struct {
+		wait, err bool
+	}{"": {false, false}, "apply": {false, false}, "wait": {true, false}, "skip": {false, true}} {
+		t.Setenv("MIGRATIONS", value)
+		c, err := LoadAdmin()
+		if (err != nil) != want.err || c.WaitForMigrations != want.wait {
+			t.Errorf("MIGRATIONS=%q: wait = %v, err = %v, want wait %v, err %v", value, c.WaitForMigrations, err, want.wait, want.err)
+		}
+	}
+}

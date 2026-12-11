@@ -34,6 +34,9 @@ type Admin struct {
 	Common
 	// SyncPublicURL is SYNC_PUBLIC_URL, the sync service's public https origin: enrollment URLs are built from it.
 	SyncPublicURL string
+	// WaitForMigrations is MIGRATIONS=wait: serve does not apply the migrations and only waits until `harper-pad-admin migrate`
+	// has, so the process can log in as harper_ui, a role without DDL rights. MIGRATIONS=apply, or unset, applies them at start.
+	WaitForMigrations bool
 }
 
 func common(defaultAddr, defaultMetricsAddr string) Common {
@@ -90,8 +93,18 @@ func LoadAdmin() (Admin, error) {
 	if err := validateURL("SYNC_PUBLIC_URL", c.SyncPublicURL); err != nil {
 		return Admin{}, err
 	}
+	switch m := os.Getenv("MIGRATIONS"); m {
+	case "", "apply":
+	case "wait":
+		c.WaitForMigrations = true
+	default:
+		return Admin{}, fmt.Errorf("MIGRATIONS: %q is not apply or wait", m)
+	}
 	return c, nil
 }
+
+// LoadMigrate reads the environment of `harper-pad-admin migrate`: the database connection only. It runs as the schema owner.
+func LoadMigrate() Common { return common("", "") }
 
 func validateURL(name, raw string) error {
 	if raw == "" {

@@ -27,6 +27,7 @@ issue() { # name common-name extended-key-usage [subjectAltName]
 issue server postgres serverAuth DNS:postgres,DNS:localhost,IP:127.0.0.1
 issue client harper_sync clientAuth
 issue admin harper_admin clientAuth
+issue ui harper_ui clientAuth
 # A certificate from the same CA with the wrong common name: PostgreSQL must refuse it for the role harper_sync.
 issue wrongcn someone_else clientAuth
 
@@ -34,16 +35,17 @@ issue wrongcn someone_else clientAuth
 # to read the client key, which is acceptable in a throwaway volume.
 chown 999:999 server.key
 chmod 600 server.key
-chmod 644 client.key admin.key wrongcn.key ca.crt
+chmod 644 client.key admin.key ui.key wrongcn.key ca.crt
 
-# TLS and a client certificate for the role (common name must equal it), for the sync and the admin role; everything else, including plain TCP, is refused.
+# TLS and a client certificate for the role (common name must equal it), for the sync, the admin and the UI role; everything else, including plain TCP, is refused.
 cat >pg_hba.conf <<'HBA'
 local all all trust
 hostssl harper harper_sync all cert
 hostssl harper harper_admin all cert
+hostssl harper harper_ui all cert
 host all all all reject
 HBA
 
 # Last: the files the services wait for.
-for f in ca.crt server.crt server.key client.crt client.key admin.crt admin.key wrongcn.crt wrongcn.key pg_hba.conf; do mv "$f" "/certs/$f"; done
+for f in ca.crt server.crt server.key client.crt client.key admin.crt admin.key ui.crt ui.key wrongcn.crt wrongcn.key pg_hba.conf; do mv "$f" "/certs/$f"; done
 cd / && rm -rf "$work"
