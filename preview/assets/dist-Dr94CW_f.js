@@ -1,0 +1,1 @@
+export{l as StreamLanguage}from"./dist-BC0a-Bch.js";
