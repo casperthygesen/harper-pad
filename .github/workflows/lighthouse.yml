@@ -58,7 +58,7 @@ jobs:
         env:
           CHROME_PATH: /usr/bin/google-chrome
           # renovate: datasource=npm depName=lighthouse
-          LIGHTHOUSE_VERSION: 13.7.0
+          LIGHTHOUSE_VERSION: 13.8.0
           # Opt in: the label lighthouse-trace on the PR (or a manual run) also keeps the trace and network log of the median runs.
           LIGHTHOUSE_SAVE_ASSETS: ${{ (github.event_name == 'workflow_dispatch' || contains(github.event.pull_request.labels.*.name, 'lighthouse-trace')) && '1' || '' }}
         run: |
